@@ -1,0 +1,185 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --white: hsl(0, 0%, 100%);
+  --stone-100: hsl(30, 54%, 90%);
+  --stone-150: hsl(30, 18%, 87%);
+  --stone-600: hsl(30, 10%, 34%);
+  --stone-900: hsl(24, 5%, 18%);
+  --brown-800: hsl(14, 45%, 36%);
+  --rose-800: hsl(332, 51%, 32%);
+  --rose-50: hsl(330, 100%, 98%);
+}
+
+body {
+  min-height: 100vh;
+  padding: 48px 20px;
+  background: var(--stone-100);
+  color: var(--stone-600);
+  font-family: "Outfit", sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.recipe-card {
+  width: min(100%, 736px);
+  margin: 0 auto;
+  padding: 40px;
+  overflow: hidden;
+  background: var(--white);
+  border-radius: 22px;
+}
+
+.hero-image {
+  display: block;
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.recipe-content {
+  padding-top: 32px;
+}
+
+h1, h2 {
+  font-family: "Young Serif", Georgia, serif;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+h1 {
+  margin-bottom: 18px;
+  color: var(--stone-900);
+  font-size: clamp(2rem, 5vw, 2.45rem);
+}
+
+.intro {
+  margin-bottom: 28px;
+}
+
+.prep-time {
+  margin: 26px 0;
+  padding: 24px 28px;
+  background: var(--rose-50);
+  border-radius: 12px;
+}
+
+.prep-time h2 {
+  margin-bottom: 12px;
+  color: var(--rose-800);
+  font-family: "Outfit", sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+ul, ol {
+  padding-left: 24px;
+}
+
+li {
+  padding-left: 16px;
+  margin: 8px 0;
+}
+
+li::marker {
+  color: var(--brown-800);
+  font-weight: 700;
+}
+
+.prep-time li::marker {
+  color: var(--rose-800);
+}
+
+strong {
+  color: var(--stone-900);
+  font-weight: 700;
+}
+
+.recipe-section h2 {
+  margin-bottom: 18px;
+  color: var(--brown-800);
+  font-size: 1.75rem;
+}
+
+.recipe-section {
+  margin: 28px 0;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--stone-150);
+  margin: 28px 0;
+}
+
+.number-list li {
+  padding-left: 14px;
+  margin-bottom: 12px;
+}
+
+.nutrition > p {
+  margin-bottom: 14px;
+}
+
+.nutrition dl > div {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 11px 28px;
+  border-bottom: 1px solid var(--stone-150);
+}
+
+.nutrition dl > div:last-child {
+  border-bottom: 0;
+}
+
+.nutrition dd {
+  color: var(--brown-800);
+  font-weight: 700;
+}
+
+.student-details {
+  margin-top: 30px;
+  padding-top: 18px;
+  border-top: 1px solid var(--stone-150);
+  color: var(--stone-900);
+  font-weight: 700;
+  text-align: center;
+}
+
+.student-details p + p {
+  margin-top: 4px;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 0;
+    background: var(--white);
+  }
+
+  .recipe-card {
+    width: 100%;
+    padding: 0;
+    border-radius: 0;
+  }
+
+  .hero-image {
+    height: 230px;
+    border-radius: 0;
+  }
+
+  .recipe-content {
+    padding: 30px 32px 36px;
+  }
+
+  h1 {
+    font-size: 2.25rem;
+  }
+
+  .prep-time {
+    padding: 22px 24px;
+  }
+}
